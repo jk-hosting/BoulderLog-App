@@ -25,6 +25,7 @@
   --line:rgba(167,139,250,.16); --line2:rgba(167,139,250,.08);
   --violet:#A78BFA; --violet-bright:#8B5CF6; --violet-deep:#6D28D9;
   --ink:#F4F2FA; --muted:#9C95AD; --green:#34A853; --maxw:1120px;
+  --tint:#7D92AB; --tint-ink:#121212;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -87,10 +88,10 @@ nav .wrap{display:flex; align-items:center; gap:24px; width:100%}
 .btn{
   display:inline-flex; align-items:center; gap:9px; font-weight:600; font-size:.98rem;
   padding:13px 22px; border-radius:14px; border:1px solid transparent; cursor:pointer;
-  background:var(--violet-bright); color:#fff;
-  box-shadow:0 10px 34px rgba(139,92,246,.32); transition:transform .18s, box-shadow .18s;
+  background:var(--tint); color:var(--tint-ink);
+  box-shadow:0 10px 34px rgba(125,146,171,.32); transition:transform .18s, box-shadow .18s;
 }
-.btn:hover{transform:translateY(-2px); box-shadow:0 16px 44px rgba(139,92,246,.45)}
+.btn:hover{transform:translateY(-2px); box-shadow:0 16px 44px rgba(125,146,171,.45)}
 .btn svg{width:18px; height:18px}
 .btn-ghost{
   display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:.98rem;
