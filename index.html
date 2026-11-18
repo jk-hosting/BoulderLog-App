@@ -160,7 +160,7 @@ section{padding:72px 0}
 
 /* VIDEO SHOWCASE */
 .vid-showcase{margin-top:52px; text-align:center}
-.vid-showcase .section-head{margin-bottom:32px}
+.vid-showcase .section-head{margin:0 auto 32px}
 .vid-showcase .device{
   display:inline-block; max-width:320px; width:78%;
   border-radius:26px; border:1px solid var(--line); overflow:hidden;
@@ -169,6 +169,11 @@ section{padding:72px 0}
 .vid-showcase .device video{
   width:100%; display:block; border-radius:0;
 }
+.vid-pair{display:flex; justify-content:center; align-items:flex-start; flex-wrap:wrap; gap:44px}
+.vid-item{flex:0 1 320px; display:flex; flex-direction:column; align-items:center}
+.vid-item h3{font-size:1.15rem; font-weight:700; margin-bottom:6px}
+.vid-item p{color:var(--muted); font-size:.95rem; margin:0 0 18px; max-width:300px}
+.vid-showcase .vid-item .device{width:100%}
 
 /* FEATURE GRID */
 .grid4{display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:44px}
@@ -233,6 +238,7 @@ footer .copy{color:var(--muted); font-size:.82rem; width:100%; margin-top:8px}
   .steps{grid-template-columns:1fr; gap:6px}
   .arrow{transform:rotate(90deg); justify-self:center}
   .hero-art .device{max-width:200px}
+  .vid-item{flex-basis:78%; max-width:320px}
 }
 </style>
 </head>
@@ -318,10 +324,23 @@ footer .copy{color:var(--muted); font-size:.82rem; width:100%; margin-top:8px}
     <div class="vid-showcase">
       <div class="section-head">
         <h2>See it in action</h2>
-        <p>From scan to send — watch a route come alive with animated hold sequencing, grade labels and flow visualisation.</p>
+        <p>From scan to send — watch a route come alive. Show your holds as animated rings or as clean outlines; both views are built in.</p>
       </div>
-      <div class="device">
-        <video src="reel-route-animations-v2.mp4" muted loop playsinline preload="metadata" poster=""></video>
+      <div class="vid-pair">
+        <div class="vid-item">
+          <h3>Rings</h3>
+          <p>Animated hold sequencing, grade labels and flow visualisation.</p>
+          <div class="device">
+            <video src="reel-route-animations-v2.mp4" muted loop playsinline preload="metadata" poster=""></video>
+          </div>
+        </div>
+        <div class="vid-item">
+          <h3>Outlines</h3>
+          <p>Every hold traced to its true shape for a clean, precise route view.</p>
+          <div class="device">
+            <video src="boulderlog-hold-outline-reel.mp4" muted loop playsinline preload="metadata"></video>
+          </div>
+        </div>
       </div>
     </div>
 
