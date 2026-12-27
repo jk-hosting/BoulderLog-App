@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BoulderLog — Your climbing wall, mapped by AI</title>
-<meta name="description" content="The complete bouldering companion — AI hold scanning, auto route setting, logbook, analytics and a training engine. On-device, offline, no account.">
+<html lang="en"><head><meta charset="utf-8">
+<script>
+if (location.origin === 'http://bouldersuite.com') {
+  location.replace(location.href.replace('http:', 'https:'));
+}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoulderLog — Bouldering Logbook &amp; AI Wall Scanner</title>
+<meta name="description" content="Scan climbing holds from a wall photo, mark your route and track attempts, sends and grades in an offline bouldering logbook for Android.">
 <meta name="theme-color" content="#0B0B0C">
+<meta property="og:site_name" content="BoulderSuite">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BoulderLog — Your climbing wall, mapped by AI">
-<meta property="og:description" content="Scan the wall, tap your holds, log the send. On-device AI, 100% offline, no account.">
+<meta property="og:title" content="BoulderLog — Bouldering Logbook &amp; AI Wall Scanner">
+<meta property="og:description" content="Scan climbing holds from a wall photo, mark your route and track attempts, sends and grades in an offline bouldering logbook for Android.">
 <meta property="og:url" content="https://bouldersuite.com/log/">
 <meta property="og:image" content="https://bouldersuite.com/log/social-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BoulderLog — Your climbing wall, mapped by AI">
-<meta name="twitter:description" content="Scan the wall, tap your holds, log the send. On-device AI, 100% offline, no account.">
+<meta name="twitter:title" content="BoulderLog — Bouldering Logbook &amp; AI Wall Scanner">
+<meta name="twitter:description" content="Scan climbing holds from a wall photo, mark your route and track attempts, sends and grades in an offline bouldering logbook for Android.">
 <meta name="twitter:image" content="https://bouldersuite.com/log/social-preview.jpg">
 <link rel="canonical" href="https://bouldersuite.com/log/">
 <link rel="preload" href="../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -169,7 +176,29 @@ footer small{font-size:15px;color:var(--dim)}
  .wall{width:min(896px,80vh)}
 }
 </style>
-<noscript><style>video,.pp{display:none}</style></noscript></head><body>
+<noscript><style>video,.pp{display:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://bouldersuite.com/log/#app",
+  "name": "BoulderLog",
+  "url": "https://bouldersuite.com/log/",
+  "description": "Scan climbing holds from a wall photo, mark your route and track attempts, sends and grades in an offline bouldering logbook for Android.",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Android",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://bouldersuite.com/#publisher",
+    "name": "JK-Hosting"
+  },
+  "image": "https://bouldersuite.com/assets/icons/log.webp",
+  "screenshot": "https://bouldersuite.com/assets/log/mint-condition.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.jkhosting.boulderlog",
+  "isAccessibleForFree": false
+}
+</script>
+</head><body>
 <div class="appbar">
   <span class="lbl">More apps</span>
   <a href="https://jk-hosting.github.io/CoffeeAeye-App/">Coffee Aeye<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>

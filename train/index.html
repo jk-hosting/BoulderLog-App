@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BoulderTrain — The training plan that thinks like a coach</title>
-<meta name="description" content="A periodized bouldering training plan that builds around your grade, gear and days — then rewrites itself every week based on how you actually climb. On-device, offline, no account.">
+<html lang="en"><head><meta charset="utf-8">
+<script>
+if (location.origin === 'http://bouldersuite.com') {
+  location.replace(location.href.replace('http:', 'https:'));
+}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoulderTrain — Personalised Climbing Training Plans</title>
+<meta name="description" content="Build a bouldering training plan around your grade, equipment and schedule. Choose from 391 workouts and adapt your plan as you climb. Offline on Android.">
 <meta name="theme-color" content="#0A0B12">
+<meta property="og:site_name" content="BoulderSuite">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BoulderTrain — The training plan that thinks like a coach">
-<meta property="og:description" content="Plan, periodize, adapt. A real multi-week bouldering block that changes when you do. On-device AI, 100% offline, no account.">
+<meta property="og:title" content="BoulderTrain — Personalised Climbing Training Plans">
+<meta property="og:description" content="Build a bouldering training plan around your grade, equipment and schedule. Choose from 391 workouts and adapt your plan as you climb. Offline on Android.">
 <meta property="og:url" content="https://bouldersuite.com/train/">
 <meta property="og:image" content="https://bouldersuite.com/train/social-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BoulderTrain — The training plan that thinks like a coach">
-<meta name="twitter:description" content="Plan, periodize, adapt. A real multi-week bouldering block that changes when you do. On-device, offline, no account.">
+<meta name="twitter:title" content="BoulderTrain — Personalised Climbing Training Plans">
+<meta name="twitter:description" content="Build a bouldering training plan around your grade, equipment and schedule. Choose from 391 workouts and adapt your plan as you climb. Offline on Android.">
 <meta name="twitter:image" content="https://bouldersuite.com/train/social-preview.jpg">
 <link rel="canonical" href="https://bouldersuite.com/train/">
 <link rel="preload" href="../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -168,7 +175,29 @@ footer small{font-size:15px;color:var(--dim)}
  .trio.cut{height:clamp(352px,min(43vw,77vh),624px)}
 }
 </style>
-<noscript><style>video,.pp{display:none}</style></noscript></head><body>
+<noscript><style>video,.pp{display:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://bouldersuite.com/train/#app",
+  "name": "BoulderTrain",
+  "url": "https://bouldersuite.com/train/",
+  "description": "Build a bouldering training plan around your grade, equipment and schedule. Choose from 391 workouts and adapt your plan as you climb. Offline on Android.",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Android",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://bouldersuite.com/#publisher",
+    "name": "JK-Hosting"
+  },
+  "image": "https://bouldersuite.com/assets/icons/train.webp",
+  "screenshot": "https://bouldersuite.com/assets/train/coach-lab.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.jkhosting.BoulderTrain",
+  "isAccessibleForFree": false
+}
+</script>
+</head><body>
 <div class="appbar">
   <span class="lbl">More apps</span>
   <a href="https://jk-hosting.github.io/CoffeeAeye-App/">Coffee Aeye<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>

@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BoulderSuite — Three apps for climbers</title>
-<meta name="description" content="BoulderLog maps the wall and keeps your logbook, BoulderTrain plans your training, BoulderHang times every hang. No accounts, and all three work offline.">
+<html lang="en"><head><meta charset="utf-8">
+<script>
+if (location.origin === 'http://bouldersuite.com') {
+  location.replace(location.href.replace('http:', 'https:'));
+}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoulderSuite — Bouldering &amp; Climbing Apps for Android</title>
+<meta name="description" content="Log climbs with BoulderLog, plan training with BoulderTrain and time hangboard sessions with BoulderHang. All three Android apps work offline without an account.">
 <meta name="theme-color" content="#0b0b0c">
+<meta property="og:site_name" content="BoulderSuite">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BoulderSuite — Three apps for climbers">
-<meta property="og:description" content="BoulderLog maps the wall and keeps your logbook, BoulderTrain plans your training, BoulderHang times every hang. No accounts, and all three work offline.">
+<meta property="og:title" content="BoulderSuite — Bouldering &amp; Climbing Apps for Android">
+<meta property="og:description" content="Log climbs with BoulderLog, plan training with BoulderTrain and time hangboard sessions with BoulderHang. All three Android apps work offline without an account.">
 <meta property="og:url" content="https://bouldersuite.com/">
 <meta property="og:image" content="https://bouldersuite.com/suite-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BoulderSuite — Three apps for climbers">
-<meta name="twitter:description" content="BoulderLog maps the wall and keeps your logbook, BoulderTrain plans your training, BoulderHang times every hang. No accounts, and all three work offline.">
+<meta name="twitter:title" content="BoulderSuite — Bouldering &amp; Climbing Apps for Android">
+<meta name="twitter:description" content="Log climbs with BoulderLog, plan training with BoulderTrain and time hangboard sessions with BoulderHang. All three Android apps work offline without an account.">
 <meta name="twitter:image" content="https://bouldersuite.com/suite-preview.jpg">
 <link rel="canonical" href="https://bouldersuite.com/">
 <link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -180,7 +187,24 @@ footer small{font-size:15px;color:var(--dim)}
  .sec .cut{height:clamp(296px,min(33vw,60vh),480px)}
  .ringone{width:min(360px,50vh)}
 }
-</style></head><body>
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://bouldersuite.com/#website",
+  "url": "https://bouldersuite.com/",
+  "name": "BoulderSuite",
+  "description": "Log climbs with BoulderLog, plan training with BoulderTrain and time hangboard sessions with BoulderHang. All three Android apps work offline without an account.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://bouldersuite.com/#publisher",
+    "name": "JK-Hosting"
+  }
+}
+</script>
+</head><body>
 <div class="appbar">
   <span class="lbl">More apps</span>
   <a href="https://jk-hosting.github.io/CoffeeAeye-App/">Coffee Aeye<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>

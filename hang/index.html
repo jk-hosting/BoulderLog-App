@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BoulderHang — Fingerboard &amp; hangboard timer</title>
-<meta name="description" content="Free fingerboard timer with 30 built-in protocols and the grip cues that go with them. Repeaters, max hangs, endurance — a phase ring and audio cues run the session. Offline, no account.">
+<html lang="en"><head><meta charset="utf-8">
+<script>
+if (location.origin === 'http://bouldersuite.com') {
+  location.replace(location.href.replace('http:', 'https:'));
+}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoulderHang — Free Hangboard &amp; Fingerboard Timer</title>
+<meta name="description" content="Time repeaters, max hangs and rest periods with audio cues. Choose from 30 hangboard routines or build your own. Free on Android and works offline.">
 <meta name="theme-color" content="#0B0B0C">
+<meta property="og:site_name" content="BoulderSuite">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BoulderHang — Fingerboard &amp; hangboard timer">
-<meta property="og:description" content="Pick a protocol, hit start, hang. 30 built-in routines, a full-screen phase ring and audio cues. Free, 100% offline, no account.">
+<meta property="og:title" content="BoulderHang — Free Hangboard &amp; Fingerboard Timer">
+<meta property="og:description" content="Time repeaters, max hangs and rest periods with audio cues. Choose from 30 hangboard routines or build your own. Free on Android and works offline.">
 <meta property="og:url" content="https://bouldersuite.com/hang/">
 <meta property="og:image" content="https://bouldersuite.com/hang/social-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BoulderHang — Fingerboard &amp; hangboard timer">
-<meta name="twitter:description" content="Pick a protocol, hit start, hang. 30 built-in routines, a full-screen phase ring and audio cues. Free, 100% offline, no account.">
+<meta name="twitter:title" content="BoulderHang — Free Hangboard &amp; Fingerboard Timer">
+<meta name="twitter:description" content="Time repeaters, max hangs and rest periods with audio cues. Choose from 30 hangboard routines or build your own. Free on Android and works offline.">
 <meta name="twitter:image" content="https://bouldersuite.com/hang/social-preview.jpg">
 <link rel="canonical" href="https://bouldersuite.com/hang/">
 <link rel="preload" href="../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -168,7 +175,34 @@ footer small{font-size:15px;color:var(--dim)}
  .four img{width:min(80%,32vh);margin-inline:auto}
 }
 </style>
-<noscript><style>video,.pp{display:none}</style></noscript></head><body>
+<noscript><style>video,.pp{display:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://bouldersuite.com/hang/#app",
+  "name": "BoulderHang",
+  "url": "https://bouldersuite.com/hang/",
+  "description": "Time repeaters, max hangs and rest periods with audio cues. Choose from 30 hangboard routines or build your own. Free on Android and works offline.",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Android",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://bouldersuite.com/#publisher",
+    "name": "JK-Hosting"
+  },
+  "image": "https://bouldersuite.com/assets/icons/hang.webp",
+  "screenshot": "https://bouldersuite.com/assets/hang/hang.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.jkhosting.BoulderHang",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.jkhosting.BoulderHang"
+  }
+}
+</script>
+</head><body>
 <div class="appbar">
   <span class="lbl">More apps</span>
   <a href="https://jk-hosting.github.io/CoffeeAeye-App/">Coffee Aeye<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
