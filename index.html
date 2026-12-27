@@ -154,7 +154,6 @@ footer small{font-size:15px;color:var(--dim)}
  .wide video{width:132%;margin-left:-16%}
  footer>div{grid-template-columns:1fr 1fr}footer>div>:first-child{grid-column:1/-1}
 }
-@media(prefers-reduced-motion:reduce){.js .up{opacity:1;transform:none}*{animation:none!important;transition:none!important}.pp{display:none}}
 
 .fan.three{gap:clamp(16px,4vw,64px)}.fan.three .ph{--w:clamp(196px,23vw,350px)}
 .sec .txt .btn{margin-top:6px}.sec .txt p,.hero .txt p{max-width:38em}
@@ -170,6 +169,15 @@ footer small{font-size:15px;color:var(--dim)}
 .pick img{width:clamp(76px,9vw,116px);height:auto;border-radius:23%;margin-bottom:12px;transition:transform .3s}.pick a:hover img{transform:translateY(-5px)}
 .pick b{font:600 clamp(15px,1.5vw,19px) Sora,sans-serif}.pick span{color:var(--dim);font-size:15px}.pick a:hover span{color:var(--ink)}
 @media(max-width:760px){.feats{grid-template-columns:1fr}.fan.three{gap:14px}.fan.three .ph{--w:52vw}}
+/* Scale previews on non-touch desktops and keep short windows in view. */
+@media (min-width:1025px) and (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)){
+ .fan{height:clamp(264px,44vh,496px)}
+ .fan .ph{--w:clamp(156px,min(17vw,32vh),264px)}
+ .fan.three .ph{--w:clamp(156px,min(18vw,34vh),280px)}
+ .sec .one .ph{--w:clamp(208px,min(22vw,38vh),320px)}
+ .sec .cut{height:clamp(296px,min(33vw,60vh),480px)}
+ .ringone{width:min(360px,50vh)}
+}
 </style></head><body>
 <div class="appbar">
   <span class="lbl">More apps</span>
@@ -188,16 +196,19 @@ const out=e=>{if(get&&get.open&&!get.contains(e.target))get.open=false;if(!list.
 document.addEventListener('click',out);document.addEventListener('focusin',out);
 nav.addEventListener('click',e=>{if(e.target.closest('a')){open(false);if(get)get.open=false}});
 document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(get&&get.open){get.open=false;get.querySelector('summary').focus()}else if(nav.classList.contains('open')){open(false);btn.focus()}})}
-{const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=s=>[...document.querySelectorAll(s)];
-if(!calm&&'IntersectionObserver'in window){
+{const $=s=>[...document.querySelectorAll(s)];
+if('IntersectionObserver'in window){
  document.documentElement.classList.add('js');
  const show=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');show.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  $('.up').forEach(e=>show.observe(e));
  const wall=document.querySelector('.wall');
  if(wall){const w=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){wall.classList.add('go')}else if(e.intersectionRatio===0){wall.classList.remove('go')}}},{threshold:[0,.3]});w.observe(wall)}
  $('video').forEach(v=>{const b=v.parentElement.querySelector('.pp');let off=false;
-  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!off)v.play().catch(()=>{});else v.pause()}),{threshold:.2});seen.observe(v);
-  b.onclick=()=>{off=!v.paused;off?v.pause():v.play();b.textContent=off?'Play':'Pause'}});
+  const play=()=>v.play().catch(()=>{if(v.paused)b.textContent='Play'});
+  v.onplaying=()=>{b.textContent='Pause'};
+  v.onpause=()=>{b.textContent='Play'};
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!off)play();else v.pause()}),{threshold:.2});seen.observe(v);
+  b.onclick=()=>{off=!v.paused;off?v.pause():play()}});
  const fan=$('.fan .ph'),k=[-.05,-.13,0,-.11,-.06];let q=0;
  addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;if(scrollY<1200)fan.forEach((p,i)=>p.style.transform=`translateY(${scrollY*k[i%5]}px)`)})},{passive:true});
 }else $('.pp').forEach(b=>b.remove())}
